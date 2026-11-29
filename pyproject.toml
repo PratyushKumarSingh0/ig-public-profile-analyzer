@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "public-instagram-profile-analyzer"
+version = "3.1.0"
+description = "Authorized public Instagram profile and post analysis"
+requires-python = ">=3.10"
+dependencies = [
+  "instaloader>=4.10.1",
+  "PyYAML>=6.0.1",
+  "numpy>=1.26.0",
+  "pandas>=2.1.0",
+  "scikit-learn>=1.3.0",
+  "textblob>=0.17.0",
+]
+
+[project.scripts]
+instagram-profile-analyzer = "main:main"
+
+[tool.setuptools]
+packages = ["core", "utils", "ai"]

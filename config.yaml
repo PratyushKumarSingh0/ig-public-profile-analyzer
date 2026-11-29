@@ -1,0 +1,35 @@
+instagram:
+  credentials:
+    username: ""
+    password: ""
+  rate_limiting:
+    max_requests_per_minute: 30
+    max_posts_per_request: 50
+    cooldown_seconds: 5
+
+proxy:
+  enabled: false
+
+analysis:
+  depth: standard
+  enable_sentiment_analysis: true
+  enable_pattern_recognition: true
+  enable_anomaly_detection: true
+  max_posts: 50
+
+output:
+  formats: [json, csv, html]
+  compress: false
+  generate_graphs: false
+  generate_reports: true
+
+storage:
+  type: local
+  path: ./output
+  cache_path: ./.cache
+  cache_ttl: 3600
+  retention_days: 30
+
+logging:
+  level: INFO
+  file: ./logs/osint.log
